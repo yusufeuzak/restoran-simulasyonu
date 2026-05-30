@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 388155ef70ce34e63833dc8121eb7523, type: 3}
+  m_Name: Karakter_hijab
+  m_EditorClassIdentifier: Assembly-CSharp::KarakterVerisi
+  karakterAdi: hijab
+  normalSprite: {fileID: 6382450733556256167, guid: ad6efb12b27e64431b1380076bb61e0a, type: 3}
+  kizginSprite: {fileID: -4224253679037496676, guid: ec43e91e797a7469e8c36616b8b25ac8, type: 3}
+  mutluSprite: {fileID: -4686761060620755001, guid: eccfa624501e94519b6607ba94a0d469, type: 3}

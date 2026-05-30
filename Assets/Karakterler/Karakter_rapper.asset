@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 388155ef70ce34e63833dc8121eb7523, type: 3}
+  m_Name: Karakter_rapper
+  m_EditorClassIdentifier: Assembly-CSharp::KarakterVerisi
+  karakterAdi: rapper
+  normalSprite: {fileID: -4341660952030905298, guid: ba3afa8e01d8b432abe8b0f6cbbe3a93, type: 3}
+  kizginSprite: {fileID: 1359793156372563630, guid: 5b1014c9c29ff478ba746dd2c89102e5, type: 3}
+  mutluSprite: {fileID: -1627100351392549403, guid: 3a4b65a01d01148baa0685caeb78dc06, type: 3}

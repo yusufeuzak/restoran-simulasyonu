@@ -1,0 +1,64 @@
+# Unity klasörleri - bunlar otomatik oluşturulur, GitHub'a eklenmez
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.booproj
+*.svd
+*.userprefs
+*.pidb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Unity3D oluşturulan meta dosyaları (bunlar gerekli, yorum satırı YAPMA)
+# MemoryCaptures/
+
+# Asset Store kilitli klasörler
+Assets/AssetStoreTools*
+
+# Visual Studio / Rider cache
+.vs/
+.idea/
+ExportedObj/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.psd
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity3D oluşturulan dosyalar
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Kullanılmayan bölümler
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+
+# OS dosyaları
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini

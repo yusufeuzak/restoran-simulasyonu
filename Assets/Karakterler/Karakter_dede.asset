@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 388155ef70ce34e63833dc8121eb7523, type: 3}
+  m_Name: Karakter_dede
+  m_EditorClassIdentifier: Assembly-CSharp::KarakterVerisi
+  karakterAdi: dede
+  normalSprite: {fileID: -1584039328900827406, guid: eb91f456f8d55448396047f5d4b20e65, type: 3}
+  kizginSprite: {fileID: -6694825326623517215, guid: 58ed2d705030b4ee2abd9fae4ffb0cb2, type: 3}
+  mutluSprite: {fileID: 4488065437960324589, guid: b36f1c281602a40fd9a6542da0b7c14d, type: 3}

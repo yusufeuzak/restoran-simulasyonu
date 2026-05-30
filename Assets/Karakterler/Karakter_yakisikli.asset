@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 388155ef70ce34e63833dc8121eb7523, type: 3}
+  m_Name: Karakter_yakisikli
+  m_EditorClassIdentifier: Assembly-CSharp::KarakterVerisi
+  karakterAdi: yakisikli
+  normalSprite: {fileID: 1420509292684126590, guid: 5962533ee5c914c309b1a427c03b7ba8, type: 3}
+  kizginSprite: {fileID: 8711342776893254970, guid: b5c8eea9e54334136bbf2c0ba377397c, type: 3}
+  mutluSprite: {fileID: 5135146236950473812, guid: d2e9d290690fb43ecb12f0693040ea91, type: 3}
